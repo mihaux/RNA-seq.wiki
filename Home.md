@@ -14,19 +14,7 @@ Welcome to the RNA-seq wiki!
 
 **NOTICE:** Cufflinks turned out to be dedicated for transcript discovery, therefore a new software "featureCounts" was proposed
 
-## Download
-
-Clone this repository to your own directory
-
-```
-git clone https://github.com/mihaux/RNA-seq.git
-```
-
-## Requirements
-
-1) Access to a Linux-based HPC service. (Tested on ARC4 cluster, based on the CentOS 7 distribution)
-
-2) Reference genome. It can be downloaded from https://genome.ucsc.edu/index.html
+## Programs installation
 
 3) Following tools need to be downloaded and installed prior to running the pipeline:
 
