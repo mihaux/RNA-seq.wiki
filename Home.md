@@ -1,5 +1,3 @@
-Welcome to the RNA-seq wiki!
-
 **NOTE: the wiki is currently under development.**
 
 ## Analysis steps:
