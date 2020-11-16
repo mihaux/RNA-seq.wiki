@@ -12,8 +12,6 @@
 
 **NOTICE:** Cufflinks turned out to be dedicated for transcript discovery, therefore a new software "featureCounts" was proposed
 
-
-
 ## Running example 
 All the steps were ran on a set of 41 samples.
 
