@@ -66,5 +66,6 @@ tar zxvf cufflinks-2.2.1.tar.gz
 [Full documentation](https://salmon.readthedocs.io/en/latest/index.html)  
 
 ```
+# install via bioconda
 
 ```
