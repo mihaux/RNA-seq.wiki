@@ -65,14 +65,9 @@ tar zxvf cufflinks-2.2.1.tar.gz
 [Salmon's website](https://combine-lab.github.io/salmon/)    
 [Full documentation](https://salmon.readthedocs.io/en/latest/index.html)  
 
-**NOTE:** there's an alternative way of installing Salmon via bioconda, check it [here](https://combine-lab.github.io/salmon/getting_started/)
+**NOTE:** the code below shows how to install the software by downloading the binary, but there's also an alternative way of installation via bioconda, check it [here](https://combine-lab.github.io/salmon/getting_started/)
 
 ```
-# download the pre-compiled binaries from the releases page
 wget https://github.com/COMBINE-lab/salmon/releases/download/v1.4.0/salmon-1.4.0_linux_x86_64.tar.gz
-
-# decompress the binary
 tar xzvf salmon-1.4.0_linux_x86_64.tar.gz
-
-
 ```
