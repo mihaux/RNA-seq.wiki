@@ -62,7 +62,7 @@ tar zxvf cufflinks-2.2.1.tar.gz
 ```
 
 - Salmon (version ) []
-
+docs: `https://salmon.readthedocs.io/en/latest/index.html`
 ```
 
 ```
