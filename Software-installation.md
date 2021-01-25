@@ -60,3 +60,9 @@ tar zxvf cufflinks-2.2.1.tar.gz
 ```
 # to be installed through R or conda
 ```
+
+- Salmon (version ) []
+
+```
+
+```
