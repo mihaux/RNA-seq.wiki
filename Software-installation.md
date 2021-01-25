@@ -61,9 +61,9 @@ tar zxvf cufflinks-2.2.1.tar.gz
 # to be installed through R or conda
 ```
 
-- Salmon (version ) [source: https://github.com/COMBINE-lab/salmon] 
-[Salmon's website](https://combine-lab.github.io/salmon/)
-[Full documentation](https://salmon.readthedocs.io/en/latest/index.html)
+- Salmon (version ) [source: https://github.com/COMBINE-lab/salmon]  
+[Salmon's website](https://combine-lab.github.io/salmon/)    
+[Full documentation](https://salmon.readthedocs.io/en/latest/index.html)  
 
 ```
 
