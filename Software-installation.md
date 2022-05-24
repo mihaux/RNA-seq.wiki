@@ -1,12 +1,12 @@
 Following tools need to be downloaded and installed prior to running the pipeline:
 
-- FastQC (version 0.11.8) [source: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/]
+- FastQC (version 0.11.9) [source: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/]
 
 ```
-wget "https://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.8.zip"
-unzip fastqc_v0.11.8.zip
+wget "https://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.9.zip"
+unzip fastqc_v0.11.9.zip
 cd FastQC
-chmod 755 fastqc      # execution rights needs to be given
+chmod 755 fastqc      # execution rights need to be given
 ```
 
 - Trimmomatic (version 0.39) [source: http://www.usadellab.org/cms/?page=trimmomatic]
